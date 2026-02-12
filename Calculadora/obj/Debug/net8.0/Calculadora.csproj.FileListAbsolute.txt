@@ -1,0 +1,14 @@
+C:\desenv\Calculadora\Calculadora\bin\Debug\net8.0\Calculadora.exe
+C:\desenv\Calculadora\Calculadora\bin\Debug\net8.0\Calculadora.deps.json
+C:\desenv\Calculadora\Calculadora\bin\Debug\net8.0\Calculadora.runtimeconfig.json
+C:\desenv\Calculadora\Calculadora\bin\Debug\net8.0\Calculadora.dll
+C:\desenv\Calculadora\Calculadora\bin\Debug\net8.0\Calculadora.pdb
+C:\desenv\Calculadora\Calculadora\obj\Debug\net8.0\Calculadora.GeneratedMSBuildEditorConfig.editorconfig
+C:\desenv\Calculadora\Calculadora\obj\Debug\net8.0\Calculadora.AssemblyInfoInputs.cache
+C:\desenv\Calculadora\Calculadora\obj\Debug\net8.0\Calculadora.AssemblyInfo.cs
+C:\desenv\Calculadora\Calculadora\obj\Debug\net8.0\Calculadora.csproj.CoreCompileInputs.cache
+C:\desenv\Calculadora\Calculadora\obj\Debug\net8.0\Calculadora.dll
+C:\desenv\Calculadora\Calculadora\obj\Debug\net8.0\refint\Calculadora.dll
+C:\desenv\Calculadora\Calculadora\obj\Debug\net8.0\Calculadora.pdb
+C:\desenv\Calculadora\Calculadora\obj\Debug\net8.0\Calculadora.genruntimeconfig.cache
+C:\desenv\Calculadora\Calculadora\obj\Debug\net8.0\ref\Calculadora.dll
