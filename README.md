@@ -1,4 +1,6 @@
 # 🧮 Calculator C# - .NET
+![Calculadora](calculadora.jpg)
+
 
 Projeto de uma calculadora desenvolvida em C# utilizando .NET, com foco em praticar lógica de programação, manipulação de eventos e organização de código.
 
